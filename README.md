@@ -122,9 +122,9 @@
 
 ## 🐍 Contribution Snake
 
-` <div align="center"> 
+<div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Awaisranahmad/Awaisranahmad/output/github-contribution-grid-snake-dark.svg"/>
-</div> `
+</div>
 
 <details>
   <summary>⚙️ How to enable the Snake animation</summary>
