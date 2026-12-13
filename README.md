@@ -63,10 +63,11 @@
 
 | 📱 Project | 🔧 Stack | 🌟 Highlights |
 |:---:|:---:|:---:|
-| **Flutter Chat App** | Flutter · Firebase · Dart | Real-time messaging, auth, clean UI |
-| **AI Chatbot** | Python · OpenAI · REST API | Context-aware, multi-turn conversation |
-| **Backend REST API** | Node.js · Express · MongoDB | JWT Auth, CRUD, modular architecture |
-| **File Organizer** | Python · OS · Automation | Auto-sorts files by type & date |
+| **[MediAssist](https://github.com/Awaisranahmad/mediassist-ai-x)** | Python · Streamlit · Groq AI | Explains lab reports & medicine photos in 10 languages · 82 tests |
+| **[Udhaar Tracker](https://github.com/Awaisranahmad/udhaar-tracker)** | Flutter · Dart | Expense + udhaar (credit) ledger for students · 30 tests |
+| **[Track Builder](https://github.com/Awaisranahmad/track-builder)** | Flutter · Flame | 96-level puzzle-driving game, live on web · 251 tests |
+| **[LED Performance App](https://awaisranahmad.github.io/r-art-led-performance/)** | JavaScript · Web Bluetooth | Client project: photo-to-LED staff app with BLE transfer · 90 tests |
+| **[Chat App Backend](https://github.com/Awaisranahmad/chat-app-backend_A)** | Node.js · Express · MongoDB | JWT auth, REST APIs, modular architecture · 59 tests |
 
 </div>
 
@@ -126,19 +127,6 @@
   <img width="100%" src="https://raw.githubusercontent.com/Awaisranahmad/Awaisranahmad/output/github-contribution-grid-snake-dark.svg"/>
 </div>
 
-<details>
-  <summary>⚙️ How to enable the Snake animation</summary>
-  <br/>
-
-  **Step 1:** Go to your repo **Settings → Actions → General → Workflow permissions**
-  Set to **Read and write permissions** ✅
-
-  **Step 2:** Create file `.github/workflows/snake.yml` and paste the provided `snake.yml` content.
-
-  **Step 3:** Go to **Actions tab → Generate Snake Animation → Run workflow**
-
-  Snake will appear in ~2 minutes!
-</details>
 
 ---
 
